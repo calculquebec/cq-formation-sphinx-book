@@ -11,7 +11,7 @@ Workshop material using Sphinx
     :titlesonly:
     :hidden:
 
-    01-subjectA
+    01-git_repos
     02-subjectB
     extra/index
 
