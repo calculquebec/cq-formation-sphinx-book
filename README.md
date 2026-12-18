@@ -24,7 +24,8 @@ Dans le dépôt GitHub -> Settings -> Pages :
 
 ## Style de programmation
 
-Indentez toujours avec 4 espaces.
+Indentez toujours avec quatre espaces, sauf pour les sous-items des listes
+(trois espaces pour les listes numérotées, sinon deux espaces).
 
 Pour configurer Vim:
 
